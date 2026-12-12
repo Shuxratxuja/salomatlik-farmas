@@ -1,4 +1,4 @@
-# Jamoat salomatligi testi
+# Farmakologiya
 
 78 ta savollik test. Savollarni 10 tadan (1–10, 11–20 …) yoki ketma-ket (1–20, 1–30 …) ishlash mumkin. Do'stlar natijalari ro'yxati va login/parol bilan kiriladigan admin kuzatuv sahifasi bor.
 
